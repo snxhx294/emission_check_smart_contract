@@ -177,13 +177,3 @@ These metrics help analyze smart contract scalability in controlled environments
 ## 📜 License
 
 This project is licensed under the **GNU GPL v3.0** License.
-
----
-
-## 🙌 Author
-
-**Sneha Mazumder**
-Final Year CS Student | Blockchain & Systems Research
-📌 Academic / Research Demonstration Project
-
-* Write a **report version** for college submission
